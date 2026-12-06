@@ -1,0 +1,26 @@
+# Core application
+streamlit
+numpy
+pandas
+
+# Machine learning and model pipelines
+# Keep this aligned with the scikit-learn version used to create your
+# saved pickle models/pipelines. Your previous Colab environment used 1.6.1.
+scikit-learn==1.6.1
+scipy
+joblib
+
+# Data visualization and Streamlit dashboards
+plotly
+matplotlib
+seaborn
+wordcloud
+
+# Statistical analysis and feature analysis
+statsmodels
+shap
+
+# Data collection / web scraping (99acres workflow)
+requests
+beautifulsoup4
+lxml
